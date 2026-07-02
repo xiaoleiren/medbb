@@ -1,0 +1,4 @@
+severity_schedule,B_Critical,bar_B,reserve_factor,reward_cap_term_if_baseline_100
+Capped baseline,10.0,2.38,1.0,100.0
+High-tail sensitivity,20.0,2.78,1.168,116.807
+Power-tail stress,50.0,3.98,1.672,167.227

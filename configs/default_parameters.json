@@ -1,0 +1,29 @@
+{
+  "g_baseline": 0.40,
+  "g_lower_bound": 0.35,
+  "k_validation_cost": 1.0,
+  "f_false_positive_cost": 2.0,
+  "L_delay_loss": 5.0,
+  "rho_U": 0.27,
+  "phi_L": 0.35,
+  "h_bar": 0.45,
+  "q_bar": 0.20,
+  "n_agents": 100,
+  "K_V": 50.0,
+  "cost_per_variant": 0.08,
+  "delta_R_pay": 0.0,
+  "coalition_base_penalty_product_m12_c3": 1.35,
+  "coalition_base_surplus_c3": 1.00,
+  "severity_distribution": {
+    "Low": 0.42,
+    "Medium": 0.38,
+    "High": 0.16,
+    "Critical": 0.04
+  },
+  "severity_values_baseline": {
+    "Low": 1.0,
+    "Medium": 2.0,
+    "High": 5.0,
+    "Critical": 10.0
+  }
+}

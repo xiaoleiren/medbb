@@ -1,0 +1,8 @@
+name: anonymous-wine-artifact
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy>=1.24
+  - pandas>=2.0
+  - matplotlib>=3.7
